@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+assets/*.pkl
+data/raw/
+data/processed/
+*.egg-info/
+dist/
+build/
+.env
